@@ -1,1 +1,3 @@
+This repository contains a comprehensive framework for conducting automated financial analysis using a multi-agent AI architecture. Built with crewAI and LangChain, it demonstrates how to solve complex, multi-step problems by dividing them among specialized AI agents.
 
+Rather than relying on a single LLM to handle extensive context, this project implements a collaborative team of agents, each equipped with specific roles, goals, and customized tools. By defining structured tasks and implementing hierarchical management, the system autonomously delegates work, evaluates outcomes, and refines results, proving the superiority of multi-agent cognition over standard LLM inference for intricate business tasks.
